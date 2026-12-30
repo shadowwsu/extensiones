@@ -1,10 +1,10 @@
 {
     "twitch-lite":  {
-                        "h":  "ECB98BF7EFE5A43535D7A765FB7D82E06E8A8E5F0DDB10D467FD4092F5EC9E80",
-                        "r":  2
+                        "h":  "D479A3795DB19FEA5AEA99848D867DC354F0DB846465CC77E748848FA433411A",
+                        "r":  3
                     },
     "7tv-lite":  {
-                     "h":  "4DE8837544754F6A6FF3D67E2D5C3008B805A95E2B3DFF0BF276368086685484",
-                     "r":  1
+                     "h":  "E6461BDC018357AD9234C7EDA080EF5E536CA496FF4BE1511A194ADD3590967F",
+                     "r":  3
                  }
 }
